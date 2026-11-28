@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #212529;
+}
+
+.container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* Navegación */
+
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #e2e2e2;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 72px;
+}
+
+.navbar-brand {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+}
+
+.nav-menu a:hover {
+    color: #1f3b57;
+}
+
+/* Contenido principal */
+
+main {
+    padding-top: 27px;
+    padding-bottom: 45px;
+}
+
+/* Encabezado */
+
+.hero {
+    background-color: white;
+    text-align: center;
+    padding: 56px 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.hero h1 {
+    margin: 0 0 16px 0;
+    color: #1f3b57;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.hero p {
+    margin: 0 auto;
+    line-height: 1.7;
+    color: #444;
+    font-size: 15px;
+}
+
+.hero .subtitle {
+    margin-bottom: 14px;
+    font-size: 17px;
+    color: #666;
+}
+
+/* Tarjetas */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 43px;
+}
+
+.card {
+    background-color: white;
+    min-height: 190px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #1f3b57;
+    font-size: 26px;
+}
+
+.card p {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Botones */
+
+.button {
+    display: inline-block;
+    padding: 8px 13px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: white;
+    color: #222;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+.button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Tabla comparativa */
+
+
+
+
+/* Título de la siguiente sección */
+
+.seccion-puertos {
+    margin-top: 60px;
+    margin-bottom: 25px;
+    color: #1f3b57;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #1f3b57;
+    color: white;
+    text-align: center;
+    padding: 21px;
+    min-height: 78px;
+}
+
+footer p {
+    margin: 0 0 7px 0;
+    font-size: 14px;
+}
+
+footer small {
+    font-size: 12px;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 800px) {
+
+    .nav-container {
+        flex-direction: column;
+        padding: 18px 20px;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+  }
