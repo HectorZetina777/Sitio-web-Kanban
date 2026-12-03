@@ -101,9 +101,9 @@ main {
     gap: 22px;
     margin-top: 43px;
 }
-
+s
 .card {
-    background-color: white;
+    background-color: rgb(253, 253, 253);
     min-height: 190px;
     padding: 30px;
     border-radius: 10px;
@@ -374,7 +374,7 @@ pre {
   margin: 14px 0;
   padding: 15px;
 
-  color: #eef5fb;
+  color: #040404;
   background-color: #263a4d;
   border-radius: 6px;
 
@@ -432,4 +432,134 @@ pre {
 
 .site-footer small {
   color: #dbe7f0;
+}
+
+.theme-toggle {
+  padding: 8px 12px;
+  border: 1px solid #1f3b57;
+  border-radius: 6px;
+  background-color: white;
+  color: #1f3b57;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  background-color: #f0f0f0;
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #6aa9df;
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #171b20;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .navbar,
+html[data-theme="dark"] .site-header {
+  background-color: #222830;
+  border-color: #3b434d;
+}pre
+
+html[data-theme="dark"] .navbar-brand,
+html[data-theme="dark"] .brand {
+  color: #f3f4f6;
+}
+
+html[data-theme="dark"] .nav-menu a,
+html[data-theme="dark"] .main-nav a {
+  color: #d1d5db;
+}
+
+html[data-theme="dark"] .nav-menu a:hover,
+html[data-theme="dark"] .main-nav a:hover,
+html[data-theme="dark"] .main-nav a.active {
+  color: #b8d7f2;
+  background-color: #303b47;
+}
+
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .page-intro,
+html[data-theme="dark"] .installation-section {
+  background-color: #242b33;
+  border-color: #3b434d;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .hero h2,
+html[data-theme="dark"] .card h2,
+html[data-theme="dark"] .card h3,
+html[data-theme="dark"] .page-intro h1,
+html[data-theme="dark"] .installation-text h2,
+html[data-theme="dark"] .installation-text h3,
+html[data-theme="dark"] .installation-text h4,
+html[data-theme="dark"] .seccion-puertos {
+  color: #b8d7f2;
+}
+
+html[data-theme="dark"] .hero p,
+html[data-theme="dark"] .card p,
+html[data-theme="dark"] .page-intro p,
+html[data-theme="dark"] .installation-text p,
+html[data-theme="dark"] .installation-text li,
+html[data-theme="dark"] .section-label {
+  color: #d1d5db;
+}
+
+html[data-theme="dark"] .hero .subtitle {
+  color: #b5bdc7;
+}
+
+html[data-theme="dark"] .installation-text a {
+  color: #8fc9fa;
+}
+
+html[data-theme="dark"] .image-box {
+  background-color: #1c232a;
+  border-color: #586574;
+  color: #c3ccd5;
+}
+
+html[data-theme="dark"] .button,
+html[data-theme="dark"] .theme-toggle {
+  background-color: #303b47;
+  border-color: #718096;
+  color: #f3f4f6;
+}
+
+html[data-theme="dark"] .button:hover,
+html[data-theme="dark"] .theme-toggle:hover {
+  background-color: #3b4a59;
+}
+
+html[data-theme="dark"] .table {
+  --bs-table-color: #e5e7eb;
+  --bs-table-bg: #242b33;
+  --bs-table-border-color: #46505c;
+  --bs-table-striped-color: #e5e7eb;
+  --bs-table-striped-bg: #2b333d;
+}
+
+html[data-theme="dark"] .list-group-item {
+  background-color: #2b333d;
+  border-color: #46505c;
+  color: #e5e7eb;
+}
+
+html[data-theme="dark"] pre,
+html[data-theme="dark"] pre.bg-light {
+  background-color: #1c232a !important;
+  border-color: #46505c !important;
+  color: #e5e7eb !important;
 }
