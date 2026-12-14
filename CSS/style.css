@@ -111,6 +111,75 @@ main {
     margin-top: 28px;
 }
 
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.page-intro.team-page-intro h1 {
+  color: #1f3b57;
+}
+
+.team-card {
+  overflow: hidden;
+  background-color: var(--white);
+  border: 1px solid #edf0f2;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(30, 48, 62, 0.08);
+}
+
+.team-card-content {
+  padding: 22px;
+}
+
+.team-card-content h2 {
+  margin: 0 0 4px;
+  color: #1f3b57;
+  font-size: 20px;
+}
+
+.team-card-content p {
+  margin: 0;
+  color: var(--text);
+}
+
+.team-card-content .member-role {
+  margin-bottom: 12px;
+  color: var(--gray);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.practice-video {
+  max-width: 960px;
+  max-height: 540px;
+  background-color: #000;
+}
+
+.team-edit-note {
+  margin-top: 28px;
+  padding: 24px;
+  background-color: var(--white);
+  border: 1px solid #edf0f2;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(30, 48, 62, 0.08);
+}
+
+.team-edit-note h2 {
+  margin: 0 0 8px;
+  color: #1f3b57;
+  font-size: 21px;
+}
+
+.team-edit-note p {
+  margin: 0;
+}
+
+.team-edit-note code {
+  overflow-wrap: anywhere;
+}
+
 .card {
     background-color: rgb(253, 253, 253);
     min-height: 190px;
@@ -384,8 +453,9 @@ pre {
 }
 
 .image-box {
-  min-height: 170px;
-  padding: 25px 20px;
+  width: 100%;
+  min-height: 0;
+  padding: 12px;
 
   display: flex;
   flex-direction: column;
@@ -394,21 +464,26 @@ pre {
 
   text-align: center;
   color: #607487;
-  background-color: #f3f6f8;
-  border: 2px dashed #9aafbf;
+  background-color: #eef3f6;
+  border: 1px solid #d8e1e7;
   border-radius: 8px;
+  overflow: hidden;
 }
 
 .image-box span {
-  margin-bottom: 8px;
+  margin: 2px 0 10px;
   color: var(--blue);
-  font-size: 19px;
+  font-size: 14px;
   font-weight: bold;
 }
 
-.image-box p {
-  margin: 0;
-  font-size: 14px;
+.image-box img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 5px;
 }
 
 .site-footer {
@@ -483,7 +558,9 @@ html[data-theme="dark"] .main-nav a.active {
 html[data-theme="dark"] .hero,
 html[data-theme="dark"] .card,
 html[data-theme="dark"] .page-intro,
-html[data-theme="dark"] .installation-section {
+html[data-theme="dark"] .installation-section,
+html[data-theme="dark"] .team-card,
+html[data-theme="dark"] .team-edit-note {
   background-color: #242b33;
   border-color: #3b434d;
   color: #e5e7eb;
@@ -494,6 +571,8 @@ html[data-theme="dark"] .hero h2,
 html[data-theme="dark"] .card h2,
 html[data-theme="dark"] .card h3,
 html[data-theme="dark"] .page-intro h1,
+html[data-theme="dark"] .team-card-content h2,
+html[data-theme="dark"] .team-edit-note h2,
 html[data-theme="dark"] .installation-text h2,
 html[data-theme="dark"] .installation-text h3,
 html[data-theme="dark"] .installation-text h4,
@@ -504,6 +583,8 @@ html[data-theme="dark"] .seccion-puertos {
 html[data-theme="dark"] .hero p,
 html[data-theme="dark"] .card p,
 html[data-theme="dark"] .page-intro p,
+html[data-theme="dark"] .team-card-content p,
+html[data-theme="dark"] .team-edit-note p,
 html[data-theme="dark"] .installation-text p,
 html[data-theme="dark"] .installation-text li,
 html[data-theme="dark"] .section-label {
@@ -562,6 +643,11 @@ html[data-theme="dark"] pre.bg-light {
 @media (max-width: 900px) {
   .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
   }
 }
 
@@ -623,6 +709,10 @@ html[data-theme="dark"] pre.bg-light {
     padding-top: 0;
   }
 
+  .image-box img {
+    height: clamp(180px, 48vw, 300px);
+  }
+
   .container > .row {
     margin-right: 0;
     margin-left: 0;
@@ -651,6 +741,10 @@ html[data-theme="dark"] pre.bg-light {
   .hero h1,
   .page-intro h1 {
     font-size: 28px;
+  }
+
+  .team-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero .subtitle,
